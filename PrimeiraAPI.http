@@ -1,0 +1,20 @@
+@PrimeiraAPI_HostAddress = https://localhost:7299
+
+GET {{PrimeiraAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+GET {{PrimeiraAPI_HostAddress}}/api/v1/employee
+
+###
+
+POST {{PrimeiraAPI_HostAddress}}/api/v1/employee
+Content-Type: application/json
+
+{
+  "name": "Jean API teste",
+  "age": 45
+}
+
+###
